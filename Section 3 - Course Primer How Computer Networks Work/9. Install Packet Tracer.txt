@@ -1,0 +1,26 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+【SkillsForAll.com 与 NetAcad.com 的关系】：
+	这是 Cisco 的两个学习平台，2024-9-5 Cisco 将 SkillsForAll.com 整合到 NetAcad.com，目前访问 SkillsForAll.com 会调转到 NetAcad.com
+	
+【Packet Tracer 的两个登录按钮】：
+	Networking Academy 和 Skills for All：左侧按钮对应 NetAcad.com 平台的账号，右侧按钮对应 SkillsForAll.com 平台的账号，无论用哪个都会登入统一的系统
+	
+	
+【使用流程】
+	1. 新用户在 NetAcad.com 注册
+	2. 根据老师回复：使用 Skills for All 按钮登录
+	3. 弹窗会先访问 auth.netacad.com 再跳转到 localhost:8001 显示此内容表示登录成功 You have successfully logged in to Cisco Packet Tracer. You may close this tab.
+	4. 复制一份新的 networks\Section 1 - Course Introduction\Course Cisco Packet Tracer Labs\Lab 2\Lab 2 - Start.pkt，通过 File > Open 打开它

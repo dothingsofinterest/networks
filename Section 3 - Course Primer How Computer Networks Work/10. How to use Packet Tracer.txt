@@ -1,0 +1,46 @@
+
+
+【Toolbars】
+	│
+	├─【Main Toolbar】: 位于主菜单下方
+	│
+		Zoom In: 整体放大视图
+		Zoom Out: 整体缩小视图
+	
+	├─【Secondary Toolbar】: 位于 Main Toolbar 下方
+	│
+		Select: 视图进入选择 Devices 模式
+		Delete: 视图进入删除 Devices 模式 
+		Add Simple PDU: 发送模拟数据包以测试连接
+	
+	├─【Bottom Toolbar】：位于底部
+		│
+		├─【Devices Menu】
+			-位于底部左侧，由 4 块组成
+			-Left Top 区域：Devices' 一级分类
+			-Left Bottom 区域：Devices' 二级分类
+			-Right Top 区域：Devices' 三级分类
+			-Right Bottom 区域：提示信息
+			
+		├─【】
+	
+【How to Add a device？】
+	1. 在 Bottom Toolbar > Devices Menu 找到一个设备
+	2. 拖动该设备图标到视图中即可
+	
+【How to Delete a device？】
+	1. 在 Secondary Toolbar 里点 Delete 按钮
+	2. 在视图中点击要删除的 Device
+	3. 弹窗中确定
+	
+	
+【How to power on/off a computer？】
+	1. 视图中单击 computer device icon
+	2. Physical 标签页下，找到机箱示意图，点击开关，绿灯亮则表开机成功，再次点击绿地灭则表示关机
+	
+	
+【How to link two computers？】
+	1. 将两台 computers power on
+	2. 在 Devices Menu 的一、二、三级分类，全部选择 thunderbolt，它叫 Automatically Choose Connection Type
+	3. 视图中，先单击 computer1，再单击 computer2
+	4. 测试连接，在 Secondary Toolbar 里找到 Add Simple PDU，先单击 computer1，再单击 computer2

@@ -34,9 +34,14 @@ spoof | spuːf | v.哄骗
 methodology | ˌmeθəˈdɑːlədʒi | n.方法论
 hexadecimal | ˌheksəˈdesɪml | adj.十六进制的
 recap | ˈriːkæp | v.概述
-hub?
+hub | a | n.集线器
 duplex | ˈduːpleks | adj.双向通讯的
 multicast | ˈmʌltikæst | v.多目广播
 outnumber | ˌaʊtˈnʌmbər | v.数量上压倒
 prevalent | ˈprevələnt | adj.流行的
 certainty | ˈsɜːrtnti | n.确定性
+Ubuntu | ʊˈbʊntuː | n.乌班图
+Packet Tracer | a | n.模拟软件
+malware | ˈmælwer | n.恶意软件
+Cisco | ˈsɪskoʊ | n.思科
+prompt | prɑːmpt | v.提示
