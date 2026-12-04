@@ -45,3 +45,6 @@ Packet Tracer | a | n.模拟软件
 malware | ˈmælwer | n.恶意软件
 Cisco | ˈsɪskoʊ | n.思科
 prompt | prɑːmpt | v.提示
+
+Section 4
+synonymous | sɪˈnɑːnɪməs | adj.同义的

@@ -10,8 +10,7 @@
 
 
 【Network topologies - 网络拓扑】
-
-	【含义】：由计算机网络中设备节点（Routers、Switches）与连接线路（Cables）组成的布局和连接结构
+	【含义】：由计算机网络中设备节点（Routers、Switches）与连接线路（Cables）组成的布局，相当于 a blueprint(蓝图)
 	【分类】：
-		-物理拓扑
-		-逻辑拓扑
+		-Physical topologies（物理拓扑）：设计如何安放和连接网络设备
+		-Logical topologies（逻辑拓扑）：设计如何流转数据。例如使用什么协议 Ethernet or CSMA/CD or 802.11 or CSMA/CA
