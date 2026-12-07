@@ -3,15 +3,31 @@
 
 
 
+					 ┌──────────── Internet ────────────┐
+					 │									│
+				 宽带接入点 						宽带接入点
+					 │					                │	
+				   Router				              Router
+					 │									│
+				   Switch						      Switch
+					 │					                │
+		┌────────────┼───────────┐		   ┌────────────┼───────────┐
+	    │            │           │	       │            │           │
+	  Device1	  Device2     Device3	  Device4	  Device5     Device6
 
 
 
 
-
-【Routers】：作用是让 devices 能在不同 LANs 之间通信，即在 WAN 通信
-
-【Switchers】：作用是让 devices 能在同一个 LAN 内通信
-
-【疑问：为什么家庭只需 routers 而不需 switchers？】
+【Switches】：
+	-作用是让 devices 能在同一个 LAN 内通信
+	-根据 MAC Address 转发数据（Ethernet Frame）
+	-普通家庭一般用不上该设备，复杂的企业网络环境下会用到该设备
+	
+【Routers】：
+	-Routers 是 devices 通向 WAN 的出口，它实现了不同 LANs 里的 devices 之间的通信
+	-根据 IP Address 转发数据（Packet）
+	-现代路由器是多功能的，它同时具备 router、switch 等功能
+	
+【疑问：为什么家庭只需 routers 而不需 Switches？】
 	1. 家庭网络的主要需求是 WAN 通信，而 LAN 内通信的需求是次要的，即使有该需求，现代路由器具备了一定的 switching 功能，例如 routers 除了 WAN 接口还设有多个 LAN 接口用于 switching
-	2. switchers 的其中一项重要功能就提供了大量的 LAN 接口，用于将大量设备纳入到一个局域网内，而家庭没有这个需求
+	2. Switches 的其中一项重要功能就提供了大量的 LAN 接口，用于将大量设备纳入到一个局域网内，而家庭没有这个需求

@@ -1,0 +1,18 @@
+
+
+
+
+
+
+
+
+
+
+
+【Radio Frequency - RF】
+	【含义】：射频，即用于无线电通信的电磁波(Electromagnetic Waves)，波段为 3K Hz ~ 300G Hz
+	【注意】：
+		-频率(Frequency)表示电磁波每秒振荡的次数，单位是 Hz(赫兹)
+		-波长(Wavelength)表示一个完整波形所占据的空间长度，单位是 λ(Lambda)，波长取决于频率
+		-频率越低，波长越长，能量越低；频率越高，波长越短，能量越高
+		-按频率从低到高 Radio Waves(3 kHz – 300 MHz) -> Gamma Rays(3×10¹⁹Hz)

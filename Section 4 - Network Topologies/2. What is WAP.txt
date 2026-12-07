@@ -1,0 +1,26 @@
+
+
+
+【WAP - Wireless Access Point】
+	【含义】：是一种网络设备，用于让无线设备（Laptop、Smartphone）通过 Wi-Fi 功能接入一个 LAN，以访问 LAN 内的资源（Printers、File Servers、DNS Servers）
+	【注意】：
+		-它是 Switches 头上的触角，扩展了 Switches 的无线接入功能，本质上还是用于接入 LAN 
+		-复杂的企业网络环境下才会用到该设备
+		-它常固定于办公室顶棚 2. What is WAP.png
+		
+		
+		
+										──────────── Internet ────────────
+														│
+													宽带接入点
+														│	
+					 ┌─────────────────────────────── Router ─────────────────────────────────┐
+					 │									│									  │
+					 │					                │									  │
+				   Switch				              Switch						       Switch
+					 │									│								      │
+				    WAP						      	   	│						   	          │
+					 │					                │								      │
+		┌────────────┼───────────┐		   ┌────────────┼───────────┐	         ┌────────────┼───────────┐
+	    │            │           │	       │            │           │			 │			  │		      │
+	  Laptop	  Smartphone   SmartTV	  Desktop1	  Desktop2    Desktop3		Printer		Server1		Server2

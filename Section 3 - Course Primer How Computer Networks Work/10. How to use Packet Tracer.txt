@@ -22,17 +22,20 @@
 			-Right Top 区域：Devices' 三级分类
 			-Right Bottom 区域：提示信息
 			
-		├─【】
+		├─【】Mesh Topology (Partial. Each server has only two network interface cards)
 	
 【How to Add a device？】
 	1. 在 Bottom Toolbar > Devices Menu 找到一个设备
 	2. 拖动该设备图标到视图中即可
 	
 【How to Delete a device？】
-	1. 在 Secondary Toolbar 里点 Delete 按钮
-	2. 在视图中点击要删除的 Device
-	3. 弹窗中确定
-	
+	方法一
+		1. 在 Secondary Toolbar 里点 Delete 按钮
+		2. 在视图中点击要删除的 Device
+		3. 弹窗中确定
+	方法二
+		1. 在视图中框选要删除的 Devices
+		2. 在 Secondary Toolbar 里点 Delete 按钮，然后确认
 	
 【How to power on/off a computer？】
 	1. 视图中单击 computer device icon
@@ -44,3 +47,8 @@
 	2. 在 Devices Menu 的一、二、三级分类，全部选择 thunderbolt，它叫 Automatically Choose Connection Type
 	3. 视图中，先单击 computer1，再单击 computer2
 	4. 测试连接，在 Secondary Toolbar 里找到 Add Simple PDU，先单击 computer1，再单击 computer2
+	
+【How to add notes】
+	1. 在 Secondary Toolbar 里点 Place Note 按钮
+	2. 视图里点击空白处，输入文字
+	3. 在 Secondary Toolbar 里点 Select 按钮

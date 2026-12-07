@@ -2,7 +2,7 @@
 
 
 【Ethernet】：
-	【含义】：以太网。一种有线局域网（LAN）技术标准，它规定了设备之间如何连接和传输数据
+	【含义】：以太网。一套有线局域网(LAN)技术标准，它规定了设备之间如何连接和传输数据
 	【注意】：
 		-OSI Model's 2nd Layer(Data Link) 和 1st Layer(Physical)
 		-Ethernet 和 Wi-Fi 都是局域网（LAN）技术，但前者通过 Cables 通信，后者通过无线电波通信

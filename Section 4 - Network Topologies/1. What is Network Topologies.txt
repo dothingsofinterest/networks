@@ -10,7 +10,29 @@
 
 
 【Network topologies - 网络拓扑】
-	【含义】：由计算机网络中设备节点（Routers、Switches）与连接线路（Cables）组成的布局，相当于 a blueprint(蓝图)
+	【含义】：由计算机网络中的设备(Routers、Switches)与线路（Cables）组成的布局，相当于 a blueprint(蓝图)
 	【分类】：
-		-Physical topologies（物理拓扑）：设计如何安放和连接网络设备
-		-Logical topologies（逻辑拓扑）：设计如何流转数据。例如使用什么协议 Ethernet or CSMA/CD or 802.11 or CSMA/CA
+		│
+		├──Physical Topologies：物理拓扑指如何组织网络硬件（选什么设备、如何连接它们）以搭建一个计算机网络
+		│			│
+		│			├──Wired Network Topologies
+		│			│	│	
+		│			│	├──Ring Topologies：Devices 依次连接形成 a ring ，主要用于数据中心，企业环境用不到
+		│			│	│
+		│			│	├──Star Topologies：Devices 连接到中心 Switch，常见于企业环境。通过 Full Mesh or Partial Mesh Topologies 冗余设计保证高可用性
+		│			│	│
+		│			│	└──Mesh Topologies：A LAN 内的每台 device 都与其他 devices 相连，构成了一张 mesh。缺点是 devices 互联需要多张显卡，成本高。常见于企业环境
+		│			│		Full Mesh Topologies: 每台 device 都互联
+		│			│		Partial Mesh Topologies: 关键 devices 互联
+		│			│
+		│			└──Wired Network Topologies
+		│				│
+		│				├──AD Hoc
+		│				│
+		│				├──Infrastructure
+		│				│
+		│				└──Mesh
+		│
+		│
+		└──Logical Topologies：逻辑拓扑。设计如何流转数据。例如使用什么协议 Ethernet or CSMA/CD or 802.11 or CSMA/CA
+		

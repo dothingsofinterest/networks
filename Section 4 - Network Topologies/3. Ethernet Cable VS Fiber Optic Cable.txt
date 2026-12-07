@@ -1,0 +1,36 @@
+
+
+
+
+
+
+
+
+
+
+Ethernet Cable VS Fiber Optic Cable
+
+
+
+
+【Ethernet Cable】
+	【含义】：铜缆
+	【特点】：
+		-介质为铜导线，通过电 Electrical Signals 传输信号
+		-易受电磁干扰
+		-接口类型 RJ45
+		-传输距离最长 100 meters
+		-成本低
+		-用途是连接电脑、Switch、Routers
+		-Twisted Pair Cable(双绞线)是其中一种
+		
+		
+【Fiber Optic Cable】
+	【含义】：铜缆
+	【特点】：
+		-介质为玻璃纤维，通过电 Light Signals 传输信号
+		-不受电磁干扰
+		-接口类型 LC、SC
+		-传输距离最长 100 meters
+		-成本高
+		-用途是连接骨干网络
