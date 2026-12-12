@@ -64,3 +64,5 @@ electromagnetic waves| ɪˌlektroʊmæɡˈnetɪk | n.电磁波
 motherboard | ˈmʌðərbɔːrd | n.主板
 nowadays | ˈnaʊədeɪz | adv.现今
 antenna | ænˈtenə | n.天线
+memorize | ˈmeməraɪz | v.背
+bandwidth | ˈbændwɪdθ | n.带宽
