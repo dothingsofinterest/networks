@@ -66,3 +66,6 @@ nowadays | ˈnaʊədeɪz | adv.现今
 antenna | ænˈtenə | n.天线
 memorize | ˈmeməraɪz | v.背
 bandwidth | ˈbændwɪdθ | n.带宽
+duplex | ˈduːpleks | adj.双向通讯的
+integrated circuitry | a | n.集成电路（芯片）
+repeater | rɪˈpiːtər | n.中继器（hup）
