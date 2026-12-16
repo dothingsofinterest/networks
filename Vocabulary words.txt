@@ -69,3 +69,7 @@ bandwidth | ˈbændwɪdθ | n.带宽
 duplex | ˈduːpleks | adj.双向通讯的
 integrated circuitry | a | n.集成电路（芯片）
 repeater | rɪˈpiːtər | n.中继器（hup）
+MAC address | a | n.MAC地址
+CAM table | a | n.MAC地址与物理插口的对应表
+likelihood | ˈlaɪklihʊd | n.probability
+rogue | roʊɡ | n.流氓

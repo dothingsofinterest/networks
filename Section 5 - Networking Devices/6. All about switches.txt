@@ -1,0 +1,48 @@
+
+
+
+
+
+
+
+
+
+					 ┌──────────── Internet ────────────┐
+					 │									│
+				 宽带接入点 						宽带接入点
+					 │					                │	
+				   Router				              Router
+					 │									│
+				   Switch						      Switch
+					 │					                │
+		┌────────────┼───────────┐		   ┌────────────┼───────────┐
+	    │            │           │	       │            │           │
+	  Device1	  Device2     Device3	  Device4	  Device5     Device6
+
+
+
+
+【Switches】
+	【含义】：一种用于电信号转发的网络设备
+	【特点】：
+		-作用是让 devices 能在同一个 LAN 内通信
+		-根据 MAC Address 转发数据（Ethernet Frame）
+		-普通家庭一般用不上该设备，复杂的企业网络环境下会用到该设备
+		-属于 Smart Devices，具备复杂计算、自主决策的能力，因为其内置有芯片（Chip or Integrated Circuitry），可实现微秒级查表和数据转发
+	【硬件】：
+		│
+		├───【Application-Specific Integrated Circuitry - ASIC】
+			【含义】：Switches' 的核心芯片，负责转发数据所需的计算任务
+			【部件】：
+				│
+				├───【Content Addressable Memory - CAM】：
+					【含义】：是 ASIC 内部的一个硬件，叫作内容可寻址存储器，内部维护着一张 MAC address 与物理插口的对应表
+					【注意】：
+						-RAM VS CAM：RAM 输入内存地址，输出该地址里的数据；而 CAM 输入数据的关键字，例如 MAC=00:1A:2B:3C:4D:5E, VLAN=10，硬件会并行比对所有存储单元，输出匹配项对应的物理插口
+						-常说的 MAC address table 就是存在 CAM 里的那张 table
+					【机制】：
+						1. 交换机从某端口收到帧
+						2. 从帧里提取源 MAC address，例如 MAC=00:1A:2B:3C:4D:5E, VLAN=10
+						3. 到 CAM Table 里查询该 MAC 地址对应的物理插口（Physical Port）地址，例如 Gi0/1
+						4. 将数据从查到的物理插口转发出去，完成数据传输
+			
