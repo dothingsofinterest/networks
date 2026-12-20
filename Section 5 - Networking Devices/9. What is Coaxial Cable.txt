@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+【Coaxial Cable】
+	【含义】：同轴电缆，即有线电视专用线
+	【结构】：
+		1. Inner Conductor 中心导体
+		2. Dielectric Insulator 绝缘介质
+		3. Outer Conductor 外导体
+		4. Outer Jacket 保护套
+	【场景】：
+		-有线电视（最典型）
+		-视频信号传输
+		-通过 DOCSIS 技术提供宽带

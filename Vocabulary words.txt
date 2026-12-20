@@ -73,3 +73,12 @@ MAC address | a | n.MAC地址
 CAM table | a | n.MAC地址与物理插口的对应表
 likelihood | ˈlaɪklihʊd | n.probability
 rogue | roʊɡ | n.流氓
+refrigerator | rɪˈfrɪdʒəreɪtər | n.冰箱
+garage | ɡəˈrɑːʒ | n.车库
+rehash | riːˈhæʃ | v.翻新
+subnetting | a | v.划分子网
+nuance | ˈnuːɑːns | n.细微差别
+modulator | ˈmɑdʒəˌleɪtər | n.调制器
+modem | ˈmoʊdem | n.调制解调器
+analog | n.模拟信号（与 digital 信号对应）
+coaxial cable | ˈkoʊˈæksiəl ˈkeɪbl | n.同轴电缆（有线电视专用线）

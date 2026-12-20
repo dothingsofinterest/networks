@@ -20,13 +20,13 @@
 
 【Switches】：
 	-作用是让 devices 能在同一个 LAN 内通信
-	-根据 MAC Address 转发数据（Ethernet Frame）
+	-通过 MAC Address 寻找目标，转发数据（Ethernet Frame）
 	-普通家庭一般用不上该设备，复杂的企业网络环境下会用到该设备
 	-属于 Smart Devices，具备复杂计算、自主决策的能力，因为其内置有芯片（Chip or Integrated Circuitry），可实现微秒级查表和数据转发
 	
 【Routers】：
 	-Routers 是 devices 通向 WAN 的出口，它实现了不同 LANs 里的 devices 之间的通信
-	-根据 IP Address 转发数据（Packet）
+	-通过 IP Address 寻找目标，转发数据（Packet）
 	-现代路由器是多功能的，它同时具备 router、switch 等功能
 	
 【疑问：为什么家庭只需 routers 而不需 Switches？】

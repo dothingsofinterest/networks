@@ -25,9 +25,9 @@
 		│
 		└─ Media Layers：负责传输相关的任务
 			│
-			├─3. Network		网络层：负责寻找地址，涉及概念 IP、ICMP、Router
+			├─3. Network		网络层：负责寻找地址，涉及概念 IP、Routers、ICMP
 			│
-			├─2. Data Link		链路层：network adapter cards / network interface
+			├─2. Data Link		链路层：network adapter cards / network interface、Switches
 			│
 			└─1. Physical		物理层：负责通过物理介质传输数据，涉及概念 cables、optical fibers、无线电波
 	【通信】：
