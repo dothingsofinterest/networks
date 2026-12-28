@@ -1,0 +1,24 @@
+
+
+
+
+
+
+
+
+
+
+
+【Modem - 调制解调器】
+	【含义】：负责转换信号的设备，modulate(调制)意思是把数字信号转成模拟信号，相当于加工数据；demodulate(解调)意思是把模拟信号转成数字信号，相当于还原数据
+	【原理】：
+		1. Digital Signal 从数字系统出来经过 Modulator，modulate（调制）为 Analog Signal
+		2. Analog Signal 经由 ISP（互联网服务提供商）主干网络传输
+		3. Analog Signal 经过 Modulator，demodulate（解调）为 Digital Signal，进入数字系统
+	【种类】：
+		DSL Modem，通过电话线信号，例如 ADSL
+		Fiber Modem，处理光信号，常说的光猫
+		Cable Modem，处理有线电视信号
+		
+		
+TODO 这位老师 modulate 和 modulate 讲反了 

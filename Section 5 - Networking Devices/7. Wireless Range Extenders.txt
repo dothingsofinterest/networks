@@ -11,4 +11,4 @@
 
 
 
-Wireless Range Extenders = a wireless hub = 信号增强器（无线的）
+Wireless Range Extenders = a wireless hub = 无线的信号增强器，用于增强 WAP 信号

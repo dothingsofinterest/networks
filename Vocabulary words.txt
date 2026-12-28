@@ -82,3 +82,4 @@ modulator | ˈmɑdʒəˌleɪtər | n.调制器
 modem | ˈmoʊdem | n.调制解调器
 analog | n.模拟信号（与 digital 信号对应）
 coaxial cable | ˈkoʊˈæksiəl ˈkeɪbl | n.同轴电缆（有线电视专用线）
+modulate | ˈmɑːdʒəleɪt | v.调节
