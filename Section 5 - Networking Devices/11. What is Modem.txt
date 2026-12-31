@@ -3,10 +3,18 @@
 
 
 
-
-
-
-
+【Modulate - 调制】：
+	【含义】：将 Message Signal 加载到 Carrier Signal(载波)上，以便更好地传输。简单的说，将「低频电磁波」模拟成「高频电磁波」以便传输。高频电磁波能量更高更密
+	【载波】：是一个具有特定频率的周期信号，例如正弦波
+	【种类】：
+		AM-Amplitude Modulation(调幅)，即通过改变 Carrier Signal 的「振幅」来模拟原信号
+		FM-Frequency Modulation(调频)，即通过改变 Carrier Signal 的「频率」来模拟原信号	
+		PM-Phase Modulation(调相)，即通过改变 Carrier Signal 的「相位」来模拟原信号	
+	【过程】：
+		1. 声音首先转换为电信号
+		2. 将声音信号加载到高频载波上
+		3. 通过天线发射调制后的信号
+		4. 接收端通过解调恢复声音信息
 
 
 【Modem - 调制解调器】

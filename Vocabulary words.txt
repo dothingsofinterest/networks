@@ -60,7 +60,7 @@ revisit | ˌriːˈvɪzɪt | v.再次讨论
 
 Section 5 
 radio frequency | a | n.射频
-electromagnetic waves| ɪˌlektroʊmæɡˈnetɪk | n.电磁波
+electromagnetic waves | ɪˌlektroʊmæɡˈnetɪk | n.电磁波
 motherboard | ˈmʌðərbɔːrd | n.主板
 nowadays | ˈnaʊədeɪz | adv.现今
 antenna | ænˈtenə | n.天线
@@ -83,3 +83,4 @@ modem | ˈmoʊdem | n.调制解调器
 analog | n.模拟信号（与 digital 信号对应）
 coaxial cable | ˈkoʊˈæksiəl ˈkeɪbl | n.同轴电缆（有线电视专用线）
 modulate | ˈmɑːdʒəleɪt | v.调节
+radio | ˈreɪdioʊ | n.无线电

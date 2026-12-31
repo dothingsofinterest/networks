@@ -1,0 +1,19 @@
+
+
+【电磁波 - electromagnetic waves】
+	【含义】：电场和磁场相互作用形成的波。电场和磁场互相垂直。光子是电磁场中的介质。
+	【相关】：
+		「frequency 频率‌」：
+			【含义】：光子在一定时间内震动的次数。光子从原点上升、到达波峰、下降回原点的完整过程叫做震动
+			【属性】：
+				-频率越高，能量越强、穿透力更强
+				-频率越高，波长越短
+		「wavelength 波长‌」：两个相邻波峰之间的距离
+	【种类】：
+		radio ‌无线电‌：───────── frequency = 10³~3×10¹¹Hz ────────────── wavelength = 1mm
+		‌microwave 微波‌：─────── frequency = 3×10⁸~3×10¹¹Hz ──────────── wavelength = 1mm ~ 1m
+		‌infrared 红外线‌：────── frequency = 3×10¹¹~4×10¹⁴Hz ─────────── wavelength = 700nm ~ 1mm
+		‌可见光‌：─────────────── frequency = 4×10¹⁴~7.5×10¹⁴Hz ───────── wavelength = 400~700mm
+		‌ultraviolet 紫外线‌：─── frequency = 7.5×10¹⁴~3×10¹⁶Hz ───────── wavelength = 10~400mm
+		X-ray ‌X射线‌：────────── frequency = 3×10¹⁶~10²⁰Hz ───────────── wavelength = 0.01~10mm
+		‌γ-ray ‌γ射线‌：────────── frequency = 3×10¹⁹Hz ────────────────── wavelength = 0.01mm
